@@ -1,5 +1,5 @@
 Graduation Project Infrastructure & DevOps Automation Pipeline
-Executive Summary
+
 This repository demonstrates a complete, end-to-end DevOps & Cloud Infrastructure Pipeline engineered for my Graduation Project web application.
 
 The primary goal of this project is to implement modern DevOps practices—including Containerization, Infrastructure as Code (IaC), Orchestration, Automated Health Monitoring, and CI/CD Pipelines—to transform the application into a scalable, cloud-ready deployment.
