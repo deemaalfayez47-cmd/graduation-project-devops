@@ -1,0 +1,22 @@
+apiVersion: apps/v1
+kind: Deployment
+metadata:
+  name: skillbridge-deployment
+  labels:
+    app: skillbridge
+spec:
+  replicas: 2
+  selector:
+    matchLabels:
+      app: skillbridge
+  template:
+    metadata:
+      labels:
+        app: skillbridge
+    spec:
+      containers:
+      - name: skillbridge-container
+        image: skillbridge-frontend:latest
+        imagePullPolicy: Never
+        ports:
+        - containerPort: 80
